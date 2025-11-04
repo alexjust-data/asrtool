@@ -1,0 +1,2 @@
+[console_scripts]
+asrtool = asrtool.cli:app

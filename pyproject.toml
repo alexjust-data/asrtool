@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asrtool"
+version = "0.1.0"
+description = "Universal transcription CLI (local files, YouTube) with faster-whisper"
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [{name="Alex Just Rodriguez"}]
+
+[project.scripts]
+asrtool = "asrtool.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["asrtool*"]
+exclude = ["media*", "outputs*", "asrtool_env*", "*.egg-info"]
