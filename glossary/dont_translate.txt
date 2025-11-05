@@ -1,0 +1,50 @@
+# Do Not Translate - Protected Terms
+# These terms should NEVER be translated, keeping their original form
+
+# Market Abbreviations & Tickers
+NASDAQ
+S&P 500
+SPX
+ES
+NQ
+MNQ
+MES
+NYSE
+CME
+
+# Technical Abbreviations
+POC
+VWAP
+EMA
+SMA
+RSI
+MACD
+ATR
+TPO
+PnL
+DCA
+CFD
+
+# Trading Specific
+Kelly
+R:R
+TP1
+TP2
+TP3
+
+# Time References
+Tick
+Volume Profile
+Market Profile
+Order Flow
+
+# Common English Trading Terms (Keep in English)
+Stop Loss
+Take Profit
+Breakeven
+Trailing Stop
+Risk-Reward
+Win Rate
+Profit Factor
+Sharpe Ratio
+Max Drawdown

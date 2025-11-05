@@ -8,6 +8,13 @@ asrtool.egg-info/dependency_links.txt
 asrtool.egg-info/entry_points.txt
 asrtool.egg-info/top_level.txt
 asrtool/core/__init__.py
+asrtool/core/alignment.py
+asrtool/core/claude_backend.py
+asrtool/core/diarize.py
 asrtool/core/export.py
+asrtool/core/export_words.py
 asrtool/core/media.py
+asrtool/core/ollama_backend.py
+asrtool/core/qa.py
 asrtool/core/transcribe.py
+asrtool/core/translate.py

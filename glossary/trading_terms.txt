@@ -1,0 +1,95 @@
+# Trading Terms Glossary
+# Technical terms that should be preserved during translation
+# These terms will be protected to maintain consistency
+
+# Order Flow & Market Profile
+POC
+Point of Control
+Value Area High
+Value Area Low
+Value Area
+Order Flow
+Market Profile
+Volume Profile
+TPO
+Time Price Opportunity
+
+# Technical Indicators
+VWAP
+Moving Average
+Exponential Moving Average
+EMA
+SMA
+RSI
+MACD
+Bollinger Bands
+Stochastic
+ATR
+Average True Range
+
+# Trading Concepts
+Kelly Criterion
+Kelly
+R:R
+Risk-Reward
+Risk Reward Ratio
+Stop Loss
+Take Profit
+TP1
+TP2
+TP3
+Breakeven
+Break Even
+Trailing Stop
+Position Size
+Position Sizing
+
+# Market Terms
+Tick
+Liquidity
+Bid-Ask Spread
+Spread
+Slippage
+Gap
+Impulse
+Correction
+Consolidation
+Breakout
+Breakdown
+Support
+Resistance
+Trend Line
+Trendline
+
+# Instruments & Indices
+ES
+NQ
+MNQ
+MES
+NASDAQ
+S&P 500
+SPX
+Futures
+Options
+CFD
+Forex
+
+# Strategies
+Scalping
+Day Trading
+Swing Trading
+Mean Reversion
+Momentum Trading
+Grid Trading
+Dollar Cost Average
+DCA
+
+# Metrics
+PnL
+Profit and Loss
+Drawdown
+Max Drawdown
+Sharpe Ratio
+Win Rate
+Profit Factor
+Expectancy
